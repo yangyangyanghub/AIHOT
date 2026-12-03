@@ -32,7 +32,7 @@ export const CATEGORIES = [
     feedLabel: "培训考试",
     section: "培训与考试",
     guide:
-      "培训通知、讲座与直播预告、报名安排、考试计划、职业资格考试、职称评审、继续教育、竞赛与技能评价，含时间、对象、报名方式、考试科目或收费标准。招聘岗位信息归新闻。",
+      "培训、研修、讲座与直播预告、公开课、报名安排、考试计划、职业资格考试、职称评审、继续教育、竞赛与技能评价，含时间、对象、报名方式、考试科目或收费标准。组织方不限于政府部门：行业学会、协会、院校、企业等组织的培训与考试安排同样归培训考试（纯招生广告除外）。招聘岗位信息归新闻。",
   },
 ] as const satisfies ReadonlyArray<{ key: string; tagColor: string; label: string; feedLabel?: string; section: string; guide: string; commentary?: true }>;
 
