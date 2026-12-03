@@ -20,13 +20,13 @@ export const EDITION_WHEN = {
 
 export const SITE = {
   /** 站名：导航、页面标题、分享图、RSS、MCP、后台都用它。 */
-  name: "邯郸政务信源",
+  name: "新闻阅读",
   /**
    * 行业词：拼进默认说法里，比如“政务 日报”“政务 动态”。
    */
   subject: "政务",
   /** 首页的完整标题（浏览器标签、搜索结果）。 */
-  homeTitle: "邯郸政务信源 — 部门政策、新闻与培训考试一站汇总",
+  homeTitle: "新闻阅读 — 部门政策、新闻与培训考试一站汇总",
   /** 主题目录页（/topics）的标题。 */
   topicsTitle: "部门主题：按自然资源、住建、生态环境等部门看最新政策与动态",
   /** 反馈表单输入框里的示例。 */
@@ -80,7 +80,7 @@ export const SITE = {
   poweredBy: { name: "AIHOT", url: "https://aihot.news" } as { name: string; url: string } | null,
   /** 结构化数据里的网站运营者（搜索引擎用）。 */
   organization: {
-    name: "邯郸政务信源",
+    name: "新闻阅读",
     /** 创始人（选填）。 */
     founder: null as Founder | null,
   },
@@ -153,13 +153,13 @@ export const ABOUT = {
   /** 页面描述（搜索结果、分享卡片）。 */
   description: `关于 ${SITE.name}：${SITE.description}`,
   /** 大标题：第一行正常颜色，第二行强调色。 */
-  headline: ["OPC 每天都有人开出新公司，", "值得看的，只有几条。"] as [string, string],
+  headline: ["国家、省、市每天都有新政策，", "值得看的，都在这里。"] as [string, string],
   /** 标题下面的一段话。{sources} 会换成实时的信源数（两边自动加空格，所以 {sources} 两边不写空格）；统计没取到时换成 sourcesFallback。 */
   lead: `${SITE.name} 替你盯着{sources}个信源：抓取、归并、打分、精选，${EDITION_WHEN.daily} 出一份日报。免费，不用注册。`,
   sourcesFallback: "十几",
   /** 信源河动画下面的四个环节。 */
   steps: {
-    collect: "官方博客、媒体和个人的订阅源都在看；更新越勤的源看得越勤，最快 15 分钟看一次。",
+    collect: "部委、省厅和市局的官网与公众号都在看；更新越勤的源看得越勤，最快 15 分钟看一次。",
     store: "抓到的都存下来，同一件事的报道归到一起，热点榜就是从这里算出来的。",
     select: `模型先看是不是这个行业的事、有没有实际信息，再写中文标题、摘要和${ITEM_COPY.reasonLabel}；营销稿和重复转发进不来。`,
     publish: `${EDITION_WHEN.daily} 出日报，${EDITION_WHEN.weekly} 出周报，${EDITION_WHEN.monthly} 出月报。`,

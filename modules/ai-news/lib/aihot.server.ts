@@ -21,7 +21,7 @@ async function getJson<T>(path: string): Promise<T> {
   const res = await fetch(`${BASE}${path}`, {
     headers: {
       Accept: "application/json",
-      "User-Agent": "OPCHOT/1.0 (AIHOT public API consumer)",
+      "User-Agent": "HDGOV/1.0 (AIHOT public API consumer)",
     },
     signal: AbortSignal.timeout(8000),
   });

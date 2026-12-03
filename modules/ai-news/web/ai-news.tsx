@@ -67,7 +67,7 @@ export function meta() {
     { title: `AI 行业资讯 · ${SITE.name}` },
     {
       name: "description",
-      content: "来自 AIHOT 的 AI 行业精选、全部动态与热点榜，与 OPCHOT 的 OPC 内容分开陈列。",
+      content: "来自 AIHOT 的 AI 行业精选、全部动态与热点榜，与本节的政务内容分开陈列。",
     },
     { property: "og:title", content: `AI 行业资讯 · ${SITE.name}` },
     { property: "og:description", content: "AIHOT 精选、全部动态与热点榜。" },
@@ -115,7 +115,7 @@ export default function AiNewsPage() {
           AI 行业资讯
         </h1>
         <p className="mt-3 max-w-[48em] text-[14.5px] leading-[1.8] text-ink-3">
-          来自 AIHOT 的 AI 行业精选、全部动态与热点榜。它与 OPCHOT 的 OPC 内容分开陈列，不进入 OPC 日报和精选评分。
+          来自 AIHOT 的 AI 行业精选、全部动态与热点榜。它与本节的政务内容分开陈列，不进入政务日报和精选评分。
         </p>
         <p className="mt-2 text-[12px] leading-[1.7] text-ink-4">
           数据来源：
