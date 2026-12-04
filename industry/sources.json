@@ -2,6 +2,23 @@
   "$comment": "OPCHOT 示范信源：首次启动时导入（scripts/seed.ts），已存在的不会被覆盖。微信公众号请在后台“信源”页添加你自建 RSS 的 feedUrl（kind=rss）；人工摘录或自建抓取脚本通过 /api/ingest/items 推送（external）。字段说明见 docs/customize.md。",
   "sources": [
     {
+      "id": "hdkcopc-news",
+      "name": "邯郸经开π·OPC生态服务平台",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "http://opchot.hdpd.com.cn:8091/portal/hdkcopc-feed.xml",
+        "_aihot": {
+          "initialBackfillLimit": 10
+        }
+      },
+      "tier": "T1_5",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": ["邯郸", "OPC", "经开区"],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
       "id": "json-opc-home-articles",
       "name": "鹅城智谷（广平 OPC 门户）：工作动态",
       "kind": "json_list",
